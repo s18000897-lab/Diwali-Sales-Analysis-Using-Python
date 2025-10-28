@@ -1,4 +1,5 @@
 🪔 Diwali Sales Analysis using Python
+
 📋 Project Overview
 
 This project analyzes sales data during the Diwali festival to uncover customer purchasing patterns, demographic trends, and business insights. Using Python’s data analysis libraries, we clean, explore, and visualize data to help businesses understand which segments drive the most revenue during the festive season.
